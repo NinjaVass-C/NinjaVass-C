@@ -1,11 +1,9 @@
 ## Hello and Welcome
 
-My name is Connor, and I am a third year Computer Programming and Analysis student at St Lawrence College. I am currently doing an internship with a company using a legacy codebase, gaining real world experience working with complex code and problems. This github account will be used to help me learn more modern frameworks and languages, while also tackling advanced concepts like DSA and system design.
-
+My name is Connor, and I am a Web Developer and Computer Programming and Analysis graduate at St Lawrence College. 
 ## Who Am I  
-💬 Connor - Computer Programming and Analysis Student  
 🧩 Hobbies - Esports Watcher, Video Game Enjoyer, and Avid Metal Listener.  
-💻 Coding - Work Experience in PHP, javascript (JQuery) and MySQL, and in my personal work Java, Springboot, and React.js.  
+💻 Coding - Work Experience in PHP, javascript (JQuery) and MySQL, and in my personal work TypeSript and Java.  
 🔨 Skills - Video/Photo Editing, Microsoft Office Experience, Working/Leading in collaberative environments.   
 ✉️ Contact - For any inquires, reach out at connorvassinfo@gmail.com  
 
@@ -13,7 +11,7 @@ My name is Connor, and I am a third year Computer Programming and Analysis stude
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,cpp,php,vue,npm,express,nodejs,github,mysql,c#,java)](https://skillicons.dev"/>
+    <img src="https://skillicons.dev/icons?i=js,html,php,react,nodejs,ts,nextjs,github,mysql,linux,)](https://skillicons.dev"/>
   </a>
 </p>
 
